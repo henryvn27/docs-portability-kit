@@ -1,0 +1,19 @@
+{
+  "id": "docs-portability-kit",
+  "name": "Docs Portability Kit",
+  "repo": "https://github.com/henryvn27/docs-portability-kit",
+  "description": "Documentation system, schema portability, artifact contracts, mappings, and versioned portable outputs.",
+  "category": "docs",
+  "install": {
+    "git": "git clone https://github.com/henryvn27/docs-portability-kit.git"
+  },
+  "verify": "ruby scripts/verify.rb",
+  "dependencies": [],
+  "conflicts": [],
+  "provides": [
+    "docs-system",
+    "portability"
+  ],
+  "license": "MIT",
+  "source": "Extracted from the manager repo skills into a standalone tool repo."
+}
